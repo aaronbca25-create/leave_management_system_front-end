@@ -208,7 +208,7 @@ body {
 }
 
 .stats-card {
-  background: var(--card-bg);
+  background: yellow;
   border: 1px solid var(--border-color);
   padding: 1.25rem;
   border-radius: var(--radius);
