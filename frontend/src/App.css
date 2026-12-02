@@ -252,7 +252,7 @@ body {
   margin-top: 0.25rem;
 }
 
-.stats-card-blue { background: #fff4e5; border-left: 4px  solid var(--primary); }
+.stats-card-blue { border-left: 4px solid var(--primary); }
 .stats-card-orange { border-left: 4px solid var(--warning); }
 .stats-card-green { border-left: 4px solid var(--success); }
 .stats-card-purple { border-left: 4px solid var(--purple); }
